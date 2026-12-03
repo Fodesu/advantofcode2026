@@ -1,0 +1,9 @@
+default:
+    just --list
+
+clean:
+	rm day1-1 day1-2
+
+build:
+    go build day1-1.go
+    rustc day1-2.rs

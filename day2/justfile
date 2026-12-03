@@ -1,0 +1,5 @@
+build:
+    zig build
+
+clean:
+    rm -r zig-out .zig-cache
